@@ -36,3 +36,4 @@ Link: <https://example.com>; rel="preconnect"
 ## See also
 
 - [Speculative loading](/en-US/docs/Web/Performance/Guides/Speculative_loading) for a comparison of `<link rel="preconnect">` and other similar performance improvement features.
+- [Correctly configure (pre) connections](https://csswizardry.com/2023/12/correctly-configure-preconnections/) on CSS Wizardry (2023)

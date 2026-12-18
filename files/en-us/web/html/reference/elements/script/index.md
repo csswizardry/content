@@ -347,3 +347,4 @@ so that the script doesn't block parsing but is guaranteed to be evaluated befor
 - {{domxref("document.currentScript")}}
 - [Flavio Copes' article on loading JavaScript efficiently and explaining the differences between `async` and `defer`](https://thevalleyofcode.com/javascript-async-defer/)
 - [JavaScript modules](/en-US/docs/Web/JavaScript/Guide/Modules) guide
+- [Speeding up async snippets](https://csswizardry.com/2022/10/speeding-up-async-snippets/) on CSS Wizardry (2022)

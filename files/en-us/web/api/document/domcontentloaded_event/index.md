@@ -184,3 +184,4 @@ document.addEventListener("DOMContentLoaded", (event) => {
 ## See also
 
 - Related events: {{domxref("Window/load_event", "load")}}, {{domxref("Document/readystatechange_event", "readystatechange")}}, {{domxref("Window/beforeunload_event", "beforeunload")}}, {{domxref("Window/unload_event", "unload")}}
+- [In defence of `DOMContentLoaded`](https://csswizardry.com/2023/07/in-defence-of-domcontentloaded/) on CSS Wizardry (2023), a case study measuring when an application initialized by deferred scripts is ready

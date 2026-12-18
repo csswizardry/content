@@ -18,3 +18,4 @@ TTI is derived by leveraging information from the [Long Task API](/en-US/docs/We
 - [Definition of TTI](https://github.com/WICG/time-to-interactive) from Web Incubator Community Group
 - [Time to Interactive — focusing on human-centric metrics](https://calibreapp.com/blog/time-to-interactive) by Radimir Bitsov
 - {{glossary("Time_to_first_byte", "Time to first byte (TTFB)")}}
+- [Front-end's missing metric: The TBT window](https://csswizardry.com/2026/06/front-ends-missing-metric-the-tbt-window/) on CSS Wizardry (2026), a case study of how TTI affects Total Blocking Time

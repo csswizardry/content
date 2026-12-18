@@ -503,3 +503,4 @@ Click the **Reset** button to restart the example.
 - [`containertimingignore`](/en-US/docs/Web/HTML/Reference/Global_attributes/containertimingignore) HTML attribute
 - {{domxref("HTMLElement.containerTiming")}}
 - {{domxref("HTMLElement.containerTimingIgnore")}}
+- [Measuring component performance with the Container Timing API](https://csswizardry.com/2026/07/meaasuring-component-performance-with-the-container-timing-api/) on CSS Wizardry (2026), a guide to choosing container boundaries and interpreting paint entries

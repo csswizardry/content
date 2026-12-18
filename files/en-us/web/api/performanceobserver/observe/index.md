@@ -76,3 +76,7 @@ observer.observe({ type: "resource", buffered: true });
 ## Browser compatibility
 
 {{Compat}}
+
+## See also
+
+- [SpeedCurve's INP observer missed its threshold](https://csswizardry.com/2026/09/web-perf-wednesday-011-speedcurves-inp-observer-missed-its-threshold/#speedcurves-inp-observer-missed-its-threshold) on CSS Wizardry (2026)

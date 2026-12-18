@@ -449,3 +449,4 @@ For code examples, see [Prerender pages in Chrome for instant page navigations](
 ## See also
 
 - [Speculative loading](/en-US/docs/Web/Performance/Guides/Speculative_loading) for a comparison of speculation rules and other similar performance improvement features.
+- [A layered approach to speculation rules](https://csswizardry.com/2024/12/a-layered-approach-to-speculation-rules/) on CSS Wizardry (2024), a worked example of selecting links for prefetching and prerendering

@@ -205,3 +205,4 @@ This includes the {{htmlelement("script")}} element, which in a real application
 - {{domxref("document.createElement()")}}
 - [Trusted Types API](/en-US/docs/Web/API/Trusted_Types_API)
 - [Cross-site scripting (XSS)](/en-US/docs/Web/Security/Attacks/XSS)
+- [Why not `document.write()`?](https://csswizardry.com/2023/01/why-not-document-write/) on CSS Wizardry (2023), a waterfall comparison of early and late script insertion

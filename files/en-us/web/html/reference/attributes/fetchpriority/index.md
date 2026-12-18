@@ -46,3 +46,4 @@ The attribute should be used sparingly, as excessive or incorrect prioritization
 ## See also
 
 - SVG {{svgattr("fetchpriority")}} attribute
+- [When all you can do is all or nothing, do nothing](https://csswizardry.com/2026/03/when-all-you-can-do-is-all-or-nothing-do-nothing/) on CSS Wizardry (2026)

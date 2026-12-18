@@ -66,3 +66,4 @@ A performance budget helps you protect optimal behavior for your current users w
 - [Start Performance Budgeting](https://addyosmani.com/blog/performance-budgets/) by Addy Osmani
 - [Performance Budgets 101](https://web.dev/articles/performance-budgets-101) by Milica Mihajlija
 - [Performance Budgets That Stick](https://timkadlec.com/remembers/2019-03-07-performance-budgets-that-stick/) by Tim Kadlec
+- [Web performance budgets, pragmatically](https://csswizardry.com/2020/01/performance-budgets-pragmatically/) on CSS Wizardry (2026)

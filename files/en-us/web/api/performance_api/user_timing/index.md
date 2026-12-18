@@ -178,3 +178,4 @@ performance.clearMeasures("myMeasure");
 - {{domxref("PerformanceMeasure")}}
 - {{domxref("PerformanceEntry")}}
 - {{domxref("PerformanceObserver")}}
+- [Measure what you impact, not what you influence](https://csswizardry.com/2022/08/measure-what-you-impact-not-what-you-influence/) on CSS Wizardry (2025)
