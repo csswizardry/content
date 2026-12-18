@@ -196,3 +196,4 @@ This happens in both the cases mentioned above, but with `content-visibility: au
 - [CSS container queries](/en-US/docs/Web/CSS/Guides/Containment/Container_queries)
 - [An Introduction to CSS Containment](https://blogs.igalia.com/mrego/2019/01/11/an-introduction-to-css-containment/) via Igalia.com (2019)
 - The {{domxref("element/contentvisibilityautostatechange_event", "contentvisibilityautostatechange")}} event
+- [What is CSS containment and how can I use it?](https://csswizardry.com/2026/04/what-is-css-containment-and-how-can-i-use-it/) on CSS Wizardry (2026), with a case study of applying containment to a reservation drawer

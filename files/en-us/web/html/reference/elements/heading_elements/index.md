@@ -328,3 +328,4 @@ The following code shows a few headings with some content under them.
 - {{HTMLElement("p")}}
 - {{HTMLElement("div")}}
 - {{HTMLElement("section")}}
+- [Managing typography on large apps](https://csswizardry.com/2016/02/managing-typography-on-large-apps/) on CSS Wizardry (2016)

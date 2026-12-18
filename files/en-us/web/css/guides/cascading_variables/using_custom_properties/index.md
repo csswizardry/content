@@ -558,3 +558,4 @@ element.style.setProperty("--my-var", jsVar + 4);
 - [CSS custom properties for cascading variables](/en-US/docs/Web/CSS/Guides/Cascading_variables) module
 - [Custom property syntax](/en-US/docs/Web/CSS/Reference/Properties/--*)
 - [CSS Properties and Values API](/en-US/docs/Web/API/CSS_Properties_and_Values_API)
+- [Pragmatic, practical, and progressive theming with custom properties](https://csswizardry.com/2016/10/pragmatic-practical-progressive-theming-with-custom-properties/) on CSS Wizardry (2016), a worked example of applying user-selected theme colors

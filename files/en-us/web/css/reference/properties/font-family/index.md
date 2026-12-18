@@ -303,3 +303,4 @@ font-family:
 - {{cssxref("font-variant-emoji")}}
 - SVG {{SVGAttr("font-family")}} attribute
 - [Learn: Fundamental text and font styling](/en-US/docs/Learn_web_development/Core/Text_styling/Fundamentals)
+- [`font-family` doesn't fall back the way you think](https://csswizardry.com/2026/04/font-family-doesnt-fall-back-the-way-you-think/) on CSS Wizardry (2026)

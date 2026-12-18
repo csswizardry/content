@@ -70,3 +70,4 @@ This is equivalent to:
 
 - [CSS backgrounds and borders](/en-US/docs/Web/CSS/Guides/Backgrounds_and_borders) module
 - [Using CSS gradients](/en-US/docs/Web/CSS/Guides/Images/Using_gradients)
+- [Improving perceived performance with multiple background images](https://csswizardry.com/2016/10/improving-perceived-performance-with-multiple-background-images/) on CSS Wizardry (2016)
