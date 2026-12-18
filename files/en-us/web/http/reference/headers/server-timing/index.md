@@ -118,3 +118,4 @@ Server-Timing: custom-metric;dur=123.4
 
 - {{domxref("PerformanceServerTiming")}}
 - {{HTTPHeader("Trailer")}} header
+- [Time to first byte: What it is and how to improve it](https://csswizardry.com/2019/08/time-to-first-byte-what-it-is-and-why-it-matters/) on CSS Wizardry (2026)

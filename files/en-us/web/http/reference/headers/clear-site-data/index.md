@@ -126,3 +126,4 @@ Finally, if the prefetched HTML document contains stale data, and also does not 
 ## See also
 
 - {{HTTPHeader("Cache-Control")}}
+- [How to clear cache and cookies on a customer's device](https://csswizardry.com/2023/10/clear-cache-on-customer-device/) on CSS Wizardry (2023), with an Express example for a customer support page

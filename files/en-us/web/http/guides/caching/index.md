@@ -692,3 +692,4 @@ For more information, see the documentation for your CDN, and consult the [servi
 - [`Cache-Control` HTTP header](/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control)
 - [RFC 9111: Hypertext Transfer Protocol (HTTP/1.1): Caching](https://datatracker.ietf.org/doc/html/RFC9111)
 - [Caching Tutorial - Mark Nottingham](https://mnot.net/cache_docs/)
+- [The three Cs: Concatenate, compress, cache](https://csswizardry.com/2023/10/the-three-c-concatenate-compress-cache/) on CSS Wizardry (2023), an example of splitting bundles by how often their contents change to improve cache reuse

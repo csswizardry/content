@@ -149,3 +149,4 @@ No-Vary-Search: params, except=("id")
 ## See also
 
 - [HTTP Caching: Vary](/en-US/docs/Web/HTTP/Guides/Caching#vary) and {{HTTPHeader("Vary")}} header
+- [Better browser caching with `No-Vary-Search`](https://csswizardry.com/2026/05/better-browser-caching-with-no-vary-search/) on CSS Wizardry (2026), with examples of caching URLs that differ only in campaign parameters

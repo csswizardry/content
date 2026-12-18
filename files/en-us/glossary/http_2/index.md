@@ -25,3 +25,4 @@ As a result, all existing applications can be delivered over the protocol withou
   - {{glossary("Latency")}}, {{glossary("head of line blocking", "Head-of-line blocking")}}
 - {{RFC("7540", "Server Push", "8.2")}}
 - [HTTP/2](https://en.wikipedia.org/wiki/HTTP/2) on Wikipedia
+- [The HTTP/1-liness of HTTP/2](https://csswizardry.com/2023/07/the-http1liness-of-http2/) on CSS Wizardry (2023), a walkthrough of request queueing and overlapping downloads in an HTTP/2 waterfall
